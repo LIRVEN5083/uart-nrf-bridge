@@ -41,4 +41,11 @@ bool send(const ControlPacket& pkt) {
     return radio.write(&pkt, PACKET_SIZE);
 }
 
+void setChannel(uint8_t channel) {
+    if (isInitialized && channel <= 125) {
+        radio.setChannel(channel);
+    }
+}
+
+
 } // namespace RadioTx

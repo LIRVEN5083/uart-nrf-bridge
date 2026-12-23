@@ -26,6 +26,7 @@ constexpr size_t  PACKET_SIZE  = 8;
 enum PacketType : uint8_t {
     CMD_PING    = 0x01, // Запрос проверки связи от ПК
     CMD_PONG    = 0x02, // Ответ от Arduino Nano
+    CMD_SET_FREQ = 0x03,  // Смена канала NRF24
     DATA_STICKS = 0x10  // Рабочий пакет с координатами стиков
 };
 
